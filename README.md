@@ -1,17 +1,8 @@
 # AroundJos
 
-Discover Everything Around Jos
+Discover Everything Around Jos - Localized discovery platform for Jos, Plateau State, Nigeria.
 
-Localized discovery platform for Jos, Plateau State, Nigeria.
-
-## Tech Stack
-- Next.js 15
-- Supabase
-- Tailwind CSS
-- Mapbox
-
-## Setup
-1. Clone repo
-2. `npm install`
-3. Add `.env.local` with Supabase keys
-4. Run `npm run dev`
+## Quick Start
+1. Create Supabase project
+2. Add .env.local with your keys
+3. npm install && npm run dev
